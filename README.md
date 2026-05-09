@@ -62,6 +62,23 @@ Loss = BCE(pos_weight=10.0) + Dice
 
 ---
 
+## Results
+
+Evaluated on **1,096 test images** (71,827,456 total pixels):
+
+| Metric         | Value  |
+|----------------|--------|
+| Pixel Accuracy | 98.24% |
+| IoU Score      | 0.5708 |
+| Dice / F1      | 0.7267 |
+| Precision      | 0.6481 |
+| Recall         | 0.8271 |
+| Specificity    | 0.9869 |
+
+> High recall (0.827) means the model catches most cracks — missing a crack is more dangerous than a false positive, so this is the right trade-off for structural inspection tasks.
+
+---
+
 ## Potential Improvements
 
 - Increase training epochs (30–50)
